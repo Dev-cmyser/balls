@@ -1,6 +1,6 @@
 {
   "name": "giper_balls_catalog",
-  "version": "0.0.20261231145759",
+  "version": "0.0.20270101152710",
   "exports": {
     "node": {
       "import": "./node.mjs",
